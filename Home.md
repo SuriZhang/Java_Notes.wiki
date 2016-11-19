@@ -1,1 +1,1 @@
-Welcome to the Java_Notes wiki!
+Notes for Coursera - Develop Powerful Interactive Software (UC San Diego)

@@ -1,7 +1,3 @@
-**Notes**
-
-* [Home](https://github.com/SuriZhang/Java_Notes/wiki)
-
 **Course Notes**
 
 * [Course 1: Object Oriented Programming in Java](https://github.com/SuriZhang/Java_Notes/wiki/Object-Oriented-Programming-in-Java)
